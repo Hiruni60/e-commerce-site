@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "password123",
+      "role": "admin"
+    }
+  ],
+  "products": [
+    {
+      "name": "Espresso",
+      "price": 6,
+      "description": "Strong coffee perfect for laziness\n",
+      "id": "1"
+    },
+    {
+      "id": "c570",
+      "name": "Affogato",
+      "price": "9",
+      "description": "its a italian coffee flavor"
+    },
+    {
+      "id": "66a3",
+      "name": "pancake",
+      "price": "5",
+      "description": "fluffy,japaneese"
+    }
+  ]
+}

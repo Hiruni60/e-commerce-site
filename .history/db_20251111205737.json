@@ -1,0 +1,5 @@
+PS F:\RAD Module\ecommerce-app> json-server --watch db.json --port 5000
+--watch/-w can be omitted, JSON Server 1+ watches for file changes by default
+File db.json not found
+PS F:\RAD Module\ecommerce-app>
+PS F:\RAD Module\ecommerce-app>
